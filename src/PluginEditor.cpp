@@ -4,7 +4,7 @@ Audo2MidiAudioProcessorEditor::Audo2MidiAudioProcessorEditor(Audo2MidiAudioProce
     : AudioProcessorEditor(&processor), audioProcessor(processor)
 {
     titleLabel.setText("Audo2Midi", juce::dontSendNotification);
-    titleLabel.setFont(juce::FontOptions(22.0f, juce::Font::bold));
+    titleLabel.setFont(titleLabel.getFont().withHeight(22.0f).boldened());
     titleLabel.setJustificationType(juce::Justification::centredLeft);
     addAndMakeVisible(titleLabel);
 

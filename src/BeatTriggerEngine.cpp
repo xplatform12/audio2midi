@@ -1,5 +1,7 @@
 #include "BeatTriggerEngine.h"
 
+#include <cmath>
+
 void BeatTriggerEngine::prepare(double newSampleRate)
 {
     sampleRate = newSampleRate > 0.0 ? newSampleRate : 44100.0;
