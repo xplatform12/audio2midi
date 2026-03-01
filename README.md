@@ -22,9 +22,9 @@ Build a first usable plugin that can:
 - accept a routed stereo audio feed from another track
 - detect beat-like transients in real time
 - generate MIDI note triggers with adjustable sensitivity
-- run as a VST3 plugin on Windows in Ableton Live Suite after host validation
+- run as a VST3 plugin on Windows in Ableton Live 12 Suite after host validation
 
-Host compatibility is a design constraint, not a solved fact yet. The exact Ableton Live build still needs to be captured and validated in-repo before release.
+Host compatibility is a design constraint, not a solved fact yet. The target host is Ableton Live 12 Suite, and the exact installed build still needs to be captured and validated in-repo before release.
 
 ## Current Stack
 
@@ -53,7 +53,7 @@ Key docs:
 2. Add the first JUCE/CMake plugin skeleton.
 3. Initialize git and create the GitHub remote.
 4. Validate local build prerequisites.
-5. Iterate on beat detection, MIDI generation, and host behavior in Ableton Live.
+5. Iterate on beat detection, MIDI generation, and host behavior in Ableton Live 12.
 
 ## Local Setup
 
@@ -75,6 +75,6 @@ make setup-check
 
 ## Near-Term Risks
 
-- Ableton routing behavior for audio-input plus MIDI-output plugins must be verified against the exact installed Live version.
+- Ableton Live 12 routing behavior for audio-input plus MIDI-output plugins must be verified against the exact installed build.
 - Real-time-safe beat detection needs to avoid allocations and GUI-thread coupling.
 - MIDI note timing, gate length, and duplicate-trigger suppression will need host testing before the first release.

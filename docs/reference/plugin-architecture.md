@@ -15,7 +15,7 @@ The first implementation targets:
 - Windows desktop development
 - VST3 plugin format
 - a JUCE-based plugin wrapper
-- host use inside the user's Ableton Live Suite environment
+- host use inside the user's Ableton Live 12 Suite environment
 
 ## Primary Signal Flow
 
@@ -42,7 +42,7 @@ The first implementation targets:
 - The audio thread must remain allocation-free during `processBlock`.
 - Parameter state must be serializable for DAW project recall.
 - Host routing behavior for audio-input and MIDI-output together is not assumed to be identical across DAWs.
-- Ableton validation is mandatory before any workflow claims are treated as stable.
+- Ableton Live 12 validation is mandatory before any workflow claims are treated as stable.
 
 ## Build Assumptions
 
